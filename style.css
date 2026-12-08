@@ -205,6 +205,7 @@ html[lang="en"] .lang-opt[data-lang="en"] { background: var(--grad); color: #0b0
 .checks li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 700; }
 .project.wide { margin-top: 20px; display: flex; gap: 20px; align-items: flex-start; }
 .project.wide .project-emoji { margin: 0; }
+.project.wide + .cards-3 { margin-top: 20px; }
 
 /* ---------- Contact ---------- */
 .contact-box {
